@@ -19,6 +19,7 @@ const packageNames = [
 	'cl',
 	'complex',
 	'csv',
+	'disasm',
 	'dkjson',
 	'earth-magnetic-field',
 	'earthquake-shear-lines',
