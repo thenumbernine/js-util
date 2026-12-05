@@ -72,7 +72,7 @@ const packageNames = [
 	'stl',
 	'struct',
 	'stupid-text-rpg',
-	'super_metroid_randomizer',
+	'super-metroid-randomizer',
 	'surface-from-connection',
 	'symmath',
 	'template',
